@@ -1,0 +1,60 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        hs: {
+          lime: '#D3FB52',
+          'lime-hover': '#C5EE42',
+          'lime-soft': '#F2FCD1',
+          ink: '#0F1115',
+          'ink-soft': '#24272E',
+          slate: '#4B5563',
+          muted: '#6B7280',
+          border: '#E4E7EC',
+          'border-strong': '#D0D5DD',
+          surface: '#FFFFFF',
+          canvas: '#F7F8FA',
+          'nav-active': '#EEF1F5',
+          blue: '#0052CC',
+          'blue-soft': '#EBF2FF',
+          green: '#0A7C42',
+          'green-soft': '#E8F7EE',
+          amber: '#B45309',
+          'amber-soft': '#FEF3C7',
+          red: '#C81E1E',
+          'red-soft': '#FDE8E8',
+        },
+      },
+      fontFamily: {
+        sans: [
+          'Inter',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          '"Segoe UI"',
+          'Roboto',
+          '"Helvetica Neue"',
+          'Arial',
+          'sans-serif',
+        ],
+        mono: [
+          '"JetBrains Mono"',
+          '"Fira Code"',
+          'ui-monospace',
+          'SFMono-Regular',
+          'Menlo',
+          'Monaco',
+          'Consolas',
+          'monospace',
+        ],
+      },
+      boxShadow: {
+        card: '0 1px 2px rgba(16, 24, 40, 0.05)',
+        'card-selected': '0 0 0 2px #0F1115, 0 2px 6px rgba(16, 24, 40, 0.06)',
+        popover: '0 12px 32px rgba(16, 24, 40, 0.14)',
+      },
+    },
+  },
+  plugins: [],
+};
