@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+      'Helvetica Neue', Arial, sans-serif;
+    background-color: #f7f8fa;
+    color: #0f1115;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #0f1115;
+    outline-offset: 2px;
+  }
+}
+
+/* Crisp thin scrollbars matching Handshake desktop UI */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #98a2b3;
+}
+
+/* Resize handles for coding environment */
+.resize-handle-x {
+  cursor: col-resize;
+  transition: background-color 120ms ease;
+}
+
+.resize-handle-x:hover,
+.resize-handle-x[data-dragging='true'] {
+  background-color: #0f1115;
+}
+
+.resize-handle-y {
+  cursor: row-resize;
+  transition: background-color 120ms ease;
+}
+
+.resize-handle-y:hover,
+.resize-handle-y[data-dragging='true'] {
+  background-color: #0f1115;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
